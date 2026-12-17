@@ -441,7 +441,7 @@ a {
 ```
 
 ## OUTPUT:
-<img width="1123" height="712" alt="Screenshot 2026-12-13 125407" src="https://github.com/user-attachments/assets/1afb52cb-fda3-43a5-82d3-364c80907425" />
+![alt text](image.png)
 
 
 ## RESULT:
